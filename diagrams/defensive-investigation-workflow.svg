@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="458" viewBox="0 0 540 458" role="img" aria-labelledby="title desc">
+  <title id="title">Defensive investigation workflow</title>
+  <desc id="desc">Four stages in the simulated SOC exercise, from alert triage and evidence review to containment and verification.</desc>
+  <rect width="540" height="458" rx="18" fill="#edf4f7"/>
+  <g font-family="Arial, sans-serif" fill="#15394c">
+    <text x="30" y="43" font-size="25" font-weight="bold">Defensive investigation workflow</text>
+    <text x="30" y="66" font-size="15">TryHackMe guided SOC simulation</text>
+    <rect x="30" y="87" width="480" height="66" rx="9" fill="#fff" stroke="#9ab7c1"/>
+    <rect x="41" y="99" width="4" height="42" rx="2" fill="#126961"/>
+    <text x="57" y="114" font-size="18" font-weight="bold">Detect</text>
+    <text x="57" y="136" font-size="15">Review the critical web alert</text>
+    <path d="M270 155v18m-4-4 4 4 4-4" fill="none" stroke="#126961" stroke-width="2"/>
+    <rect x="30" y="178" width="480" height="66" rx="9" fill="#fff" stroke="#9ab7c1"/>
+    <rect x="41" y="190" width="4" height="42" rx="2" fill="#126961"/>
+    <text x="57" y="205" font-size="18" font-weight="bold">Investigate</text>
+    <text x="57" y="227" font-size="15">Review the source and attempted page access</text>
+    <path d="M270 246v18m-4-4 4 4 4-4" fill="none" stroke="#126961" stroke-width="2"/>
+    <rect x="30" y="269" width="480" height="66" rx="9" fill="#fff" stroke="#9ab7c1"/>
+    <rect x="41" y="281" width="4" height="42" rx="2" fill="#126961"/>
+    <text x="57" y="296" font-size="18" font-weight="bold">Respond</text>
+    <text x="57" y="318" font-size="15">Apply blocking, rate limiting and protective filtering</text>
+    <path d="M270 337v18m-4-4 4 4 4-4" fill="none" stroke="#126961" stroke-width="2"/>
+    <rect x="30" y="360" width="480" height="66" rx="9" fill="#fff" stroke="#9ab7c1"/>
+    <rect x="41" y="372" width="4" height="42" rx="2" fill="#126961"/>
+    <text x="57" y="387" font-size="18" font-weight="bold">Verify</text>
+    <text x="57" y="409" font-size="15">Check the dashboard outcome and control deployment</text>
+  </g>
+</svg>
